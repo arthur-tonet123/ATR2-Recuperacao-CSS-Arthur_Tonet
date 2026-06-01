@@ -1,0 +1,97 @@
+/* Reset geral para remover margens e espaçamentos padrão dos navegadores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Define a aparência geral da página, fonte, cores e espaçamento */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #1a202c;
+    padding: 24px;
+}
+
+/* Centraliza o conteúdo do cabeçalho */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Define o tamanho principal do título */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Destaca a profissão com uma cor diferente */
+.profissao {
+    font-size: 1.4rem;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+/* Exibe uma frase menor abaixo da profissão */
+.frase {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+/*
+Margin cria espaço FORA do elemento.
+Padding cria espaço DENTRO do elemento.
+*/
+
+/* Estiliza os cartões de habilidades */
+.cartao-habilidade {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    margin-bottom: 15px;
+}
+
+/* 
+Utiliza Flexbox para organizar os cartões de habilidade.
+display:flex coloca os elementos lado a lado.
+flex-wrap permite quebrar a linha quando necessário.
+gap adiciona espaçamento entre os cartões.
+justify-content centraliza os cartões horizontalmente.
+*/
+.cartoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+
+/* Mantém todos os itens alinhados verticalmente */
+.lista-contato {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Aplica estilos específicos para telas com até 600px de largura */
+@media (max-width: 600px) {
+
+    /* Reduz o espaçamento interno da página em telas menores */
+    body {
+        padding: 12px;
+    }
+
+    /* Faz os cartões ocuparem toda a largura disponível da tela */
+    .cartao-habilidade {
+        width: 100%;
+    }
+
+    /* Organiza os contatos em coluna e alinha os itens à esquerda */
+    .lista-contato {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
